@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `warden` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # warden
 
 **An OIDC/JWT access gate that proves — in CI — it admits a valid token and rejects every forged one.**
